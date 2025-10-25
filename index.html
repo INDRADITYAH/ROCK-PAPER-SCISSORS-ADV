@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rock Paper Scissors — Animated</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="game">
+      <h1>Rock Paper Scissors</h1>
+
+      <div class="players">
+        <!-- Player (Left) -->
+        <div class="player player-left" id="player-you">
+          <div class="head"></div>
+          <div class="body"></div>
+          <div class="arm arm-left">
+            <div class="hand hand-left" id="hand-you"></div>
+          </div>
+        </div>
+
+        <!-- Player (Right / Computer) -->
+        <div class="player player-right" id="player-computer">
+          <div class="head"></div>
+          <div class="body"></div>
+          <div class="arm arm-right">
+            <div class="hand hand-right" id="hand-computer"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="choices">
+        <button class="choice-btn" data-choice="rock">✊ Rock</button>
+        <button class="choice-btn" data-choice="paper">✋ Paper</button>
+        <button class="choice-btn" data-choice="scissors">✌ Scissors</button>
+      </div>
+
+      <div class="result">
+        <p id="user-choice">Your Choice: -</p>
+        <p id="computer-choice">Computer's Choice: -</p>
+        <h2 id="winner">Result: -</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confetti library (canvas-confetti) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+  <!-- Sounds (these files must be in the same folder) -->
+  <audio id="sound-click" src="click.mp3" preload="auto"></audio>
+  <audio id="sound-win" src="win.mp3" preload="auto"></audio>
+  <audio id="sound-lose" src="lose.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
